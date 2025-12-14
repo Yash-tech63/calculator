@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: light;
+    src: url(./Super\ Croissant.ttf);
+    border-bottom: 2x solid black;
+}
+
+.calculator h1 {
+    font-family: light;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 20px;
+    height: 500px;
+    width: 400px;
+    background-color: lightblue;
+
+}
+
+input {
+    height: 75px;
+    width: 350px;
+    background-color: rgb(239, 239, 230);
+    margin-top: 70px;
+    border-radius: 20px;
+    padding: 10px;
+
+}
+
+.operator {
+    width: 350px;
+
+    margin-top: 25px;
+
+
+}
+
+button {
+    height: 50px;
+    width: 70px;
+    margin: 7px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+
+}
+
+#blue {
+    background-color: rgb(24, 165, 247);
+}
+
+#orange {
+    background-color: orange;
+}
+
+#dark {
+    background-color: rgb(245, 96, 9);
+}
+
+#green {
+    background-color: lightgreen;
+}
+
+.button:hover {
+    background-color: #0288d1;
+    transform: scale(1.25);
+}
+
+.button:active {
+    transform: scale(0.95);
+}
+
+.button.clear {
+    background-color: #ff5722;
+}
+
+.button.clear:hover {
+    background-color: #e64a19;
+}
+
+.button.equal {
+    background-color: #8bc34a;
+}
+
+.button.equal:hover {
+    background-color: #689f38;
+}
+
+.button.operatation {
+    background-color: #ff9800;
+}
+
+.button.operatation:hover {
+    background-color: #f57c00;
+}
